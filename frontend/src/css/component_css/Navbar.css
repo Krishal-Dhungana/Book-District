@@ -1,0 +1,148 @@
+/* Mobile */
+@media (max-width: 480px) {
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+    min-height: 70px;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: -50%;
+    display: flex;
+    width: 50%;
+    border: 1px solid black;
+    border-radius: 0 1% 1% 0;
+    transition: left 0.2s linear;
+  }
+
+  .navbar.active {
+    left: 0;
+  }
+
+  .navbar ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    width: 100%;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .navbar ul li {
+    padding: 15px;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    color: black;
+  }
+
+  .navbar ul li:has(a.active) {
+    border: 2px solid rgba(43, 40, 40, 0.171);
+    padding: 3px;
+    border-radius: 10px;
+  }
+
+  .barmenu {
+    cursor: pointer;
+    margin-right: 15px;
+  }
+}
+
+/* Tablet */
+@media(min-width:481px) and (max-width: 768px) {}
+
+/* Laptop */
+@media (min-width:769px) and (max-width: 1024px) {
+
+
+  .header {
+    border: 1px solid black;
+  }
+
+  .navbar {
+    width: 100%;
+    min-height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navbar ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+  }
+
+  .navbar ul li {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    color: black;
+  }
+
+  .navbar ul li:has(a.active) {
+    border: 2px solid rgba(43, 40, 40, 0.171);
+    padding: 3px;
+    border-radius: 10px;
+  }
+
+  .barmenu {
+    display: none;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+
+
+  .navbar {
+    width: 100%;
+    min-height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navbar ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+  }
+
+  .navbar ul li {
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    color: black;
+  }
+
+  .navbar ul li:has(a.active) {
+    border: 2px solid rgba(43, 40, 40, 0.171);
+    padding: 3px;
+    border-radius: 10px;
+  }
+
+  .barmenu {
+    display: none;
+  }
+
+}
