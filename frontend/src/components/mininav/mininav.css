@@ -1,0 +1,16 @@
+/* Desktop */
+@media (min-width: 1025px) {
+  .mininav {
+    height: 60px;
+    outline: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30%;
+    margin-top: 1%;
+
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+}

@@ -1,9 +1,10 @@
-import "../css/component_css/Navbar.css";
+import "./Navbar.css";
 import { CgMenu } from "react-icons/cg";
 import { IoClose } from "react-icons/io5";
+import { BsBook } from "react-icons/bs";
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import logo from '../assets/logo.png'
+// import logo from "../../assets/logo.png";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -12,14 +13,16 @@ const Navbar = () => {
     <div className="header">
       <div className={`navbar ${menuOpen ? "active" : ""}`}>
         <ul>
-          <li style={{ cursor: "default", display:'flex', alignItems:'center', justifyContent:"center"}}>
-            <img src={logo} alt="logo" height={60} width={60}  />
-          </li>
-          <li >
-            <NavLink to="/" className="action">Home</NavLink>
+          <li>
+            <BsBook className="logo" size={40}/>
           </li>
           <li>
-            <NavLink to="/explore"> Explore</NavLink>
+            <NavLink to="/" className="action">
+              Home
+            </NavLink>
+          </li>
+          <li>
+            <NavLink to="/explore">Explore</NavLink>
           </li>
           <li>
             <NavLink to="/trending">Trending</NavLink>
